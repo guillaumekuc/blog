@@ -11,10 +11,10 @@ layout: default
 <script src="{{ '/assets/js/copy-link.js' | relative_url }}"></script>
 
 {% if content contains '\(' or content contains '\[' %}
-<!-- Math: kramdown turns $$...$$ into \(...\) (inline) and \[...\] (display); KaTeX renders them. -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+<!-- Math: kramdown turns $$...$$ into \(...\) (inline) and \[...\] (display); KaTeX 0.16.11 (assets/katex, woff2 fonts only) renders them. -->
+<link rel="stylesheet" href="{{ '/assets/katex/katex.min.css' | relative_url }}">
+<script defer src="{{ '/assets/katex/katex.min.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/katex/contrib/auto-render.min.js' | relative_url }}"
   onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
 {% endif %}
 
