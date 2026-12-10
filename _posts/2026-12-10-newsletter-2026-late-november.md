@@ -35,9 +35,9 @@ A circle around a Center of Vision, or Horizon point represents a 90° field of 
 
 A pair of vanishing points sits on an axis. Their distances to the Center of Vision as a fraction of the circle radius, are always the inverse of each other, in the opposite direction. 
 
-For example, if the left vanishing point is halfway between the circle and the Center of Vision, then its pair, the right vanishing point, will be at double the radius distance in the opposite direction. $lVP$ at 1/3 → 3 radii for $rVP$, the other way. Up to a null and infinity pair, which turns the model into a single-point perspective scenario.
+For example, if the left vanishing point is halfway between the circle and the Center of Vision, then its pair, the right vanishing point, will be at double the radius distance in the opposite direction. $$lVP$$ at 1/3 → 3 radii for $$rVP$$, the other way. Up to a null and infinity pair, which turns the model into a single-point perspective scenario.
 
-The fuller model adds a third vanishing point for the missing axis, as well as the possibility to tilt the view. When a third vanishing point is added, the Center of Vision and the Horizon Point decouple ; the horizon line is offset. We find the same inverse relationship between $d(tVP,CoV)$ and $d(h,CoV)$ as fractions of the circle radius as we did for $d(lVP,CoV)$ and $d(rVP,CoV)$ over $R$ in the previous scenario. But here, because $CoV$ and $h$ have decoupled, lVP and rVP relate to their own circle, whom radius is the hypotenuse formed by $d(CoV, h)$ and $R$.
+The fuller model adds a third vanishing point for the missing axis, as well as the possibility to tilt the view. When a third vanishing point is added, the Center of Vision and the Horizon Point decouple ; the horizon line is offset. We find the same inverse relationship between $$d(tVP,CoV)$$ and $$d(h,CoV)$$ as fractions of the circle radius as we did for $$d(lVP,CoV)$$ and $$d(rVP,CoV)$$ over $$R$$ in the previous scenario. But here, because $$CoV$$ and $$h$$ have decoupled, lVP and rVP relate to their own circle, whom radius is the hypotenuse formed by $$d(CoV, h)$$ and $$R$$.
 Together these controls cover the three axes an object can rotate along.
 
 <div class="ggb-embed" data-ggb="/blog/assets/newsletter-202611/07-fov-circle-by-hand-3vp.ggb" style="max-width:100%"></div>
