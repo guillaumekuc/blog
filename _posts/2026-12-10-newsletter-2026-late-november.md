@@ -28,9 +28,7 @@ I solved it by finding some of the geometric relationships that govern how vanis
 
 A simplified GeoGebra model shows how it works:
 
-<div class="ggb-embed" style="max-width:100%"><div id="ggb-06-fov-circle-by-hand"></div></div>
-<script src="https://www.geogebra.org/apps/deployggb.js"></script>
-<script>new GGBApplet({appName:"classic",filename:"/blog/assets/newsletter-202611/06-fov-circle-by-hand.ggb",width:1000,height:640,showToolBar:false,showMenuBar:false,showAlgebraInput:false,showResetIcon:true,enableShiftDragZoom:true,scaleContainerClass:"ggb-embed"},true).inject("ggb-06-fov-circle-by-hand");</script>
+<div class="ggb-embed" data-ggb="/blog/assets/newsletter-202611/06-fov-circle-by-hand.ggb" style="max-width:100%"></div>
 <p><em>Interactive GeoGebra model (<a href="/blog/assets/newsletter-202611/06-fov-circle-by-hand.ggb">download the .ggb</a>).</em></p>
 
 A circle around a Center of Vision, or Horizon point represents a 90° field of vision. The smaller that circle, the more FoV can be represented on the page. The bigger that circle, the less.
@@ -42,9 +40,7 @@ For example, if the left vanishing point is halfway between the circle and the C
 The fuller model adds a third vanishing point for the missing axis, as well as the possibility to tilt the view. When a third vanishing point is added, the Center of Vision and the Horizon Point decouple ; the horizon line is offset. We find the same inverse relationship between $d(tVP,CoV)$ and $d(h,CoV)$ as fractions of the circle radius as we did for $d(lVP,CoV)$ and $d(rVP,CoV)$ over $R$ in the previous scenario. But here, because $CoV$ and $h$ have decoupled, lVP and rVP relate to their own circle, whom radius is the hypotenuse formed by $d(CoV, h)$ and $R$.
 Together these controls cover the three axes an object can rotate along.
 
-<div class="ggb-embed" style="max-width:100%"><div id="ggb-07-fov-circle-by-hand-3vp"></div></div>
-<script src="https://www.geogebra.org/apps/deployggb.js"></script>
-<script>new GGBApplet({appName:"classic",filename:"/blog/assets/newsletter-202611/07-fov-circle-by-hand-3vp.ggb",width:1000,height:640,showToolBar:false,showMenuBar:false,showAlgebraInput:false,showResetIcon:true,enableShiftDragZoom:true,scaleContainerClass:"ggb-embed"},true).inject("ggb-07-fov-circle-by-hand-3vp");</script>
+<div class="ggb-embed" data-ggb="/blog/assets/newsletter-202611/07-fov-circle-by-hand-3vp.ggb" style="max-width:100%"></div>
 <p><em>Interactive GeoGebra model (<a href="/blog/assets/newsletter-202611/07-fov-circle-by-hand-3vp.ggb">download the .ggb</a>).</em></p>
 
 A plugin version followed: the maths got handled computationally rather than geometrically, in JavaScript, within Photoshop as a host application. The plugin architecture at the time was CEP, for Common Extensibility Platform.
