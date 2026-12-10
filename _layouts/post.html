@@ -10,37 +10,4 @@ layout: default
 
 <script src="{{ '/assets/js/copy-link.js' | relative_url }}"></script>
 
-{% if content contains '\(' or content contains '\[' %}
-<!-- Math: kramdown turns $$...$$ into \(...\) (inline) and \[...\] (display); KaTeX 0.16.11 (assets/katex, woff2 fonts only) renders them. -->
-<link rel="stylesheet" href="{{ '/assets/katex/katex.min.css' | relative_url }}">
-<script defer src="{{ '/assets/katex/katex.min.js' | relative_url }}"></script>
-<script defer src="{{ '/assets/katex/contrib/auto-render.min.js' | relative_url }}"
-  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
-{% endif %}
-
-{% if content contains 'data-ggb=' %}
-<!-- GeoGebra: each <div class="ggb-embed" data-ggb="file.ggb"> becomes an interactive applet (GeoGebra's deployggb.js; needs the reader online). -->
-<script src="https://www.geogebra.org/apps/deployggb.js"></script>
-<script>
-  document.querySelectorAll('.ggb-embed[data-ggb]').forEach(function (box, i) {
-    var target = document.createElement('div');
-    target.id = 'ggb-applet-' + i;
-    box.appendChild(target);
-    new GGBApplet({
-      appName: box.dataset.ggbApp || 'classic',
-      filename: box.dataset.ggb,
-      width: +(box.dataset.ggbWidth || 1000), height: +(box.dataset.ggbHeight || 640),
-      showToolBar: false, showMenuBar: false, showAlgebraInput: false, showResetIcon: true,
-      enableShiftDragZoom: true, scaleContainerClass: 'ggb-embed'
-    }, true).inject(target.id);
-  });
-</script>
-{% endif %}
-
-{% if content contains 'language-fretboard' or content contains 'language-notation' or content contains 'language-progression' %}
-<!-- ```fretboard, ```notation and ```progression blocks become Music Notebook drawings; without JavaScript the code stays. -->
-<script type="module">
-  import { renderAll } from '{{ "/assets/js/music-notebook/music-notebook.js" | relative_url }}';
-  renderAll();
-</script>
-{% endif %}
+{% include post-scripts.html content=content %}
