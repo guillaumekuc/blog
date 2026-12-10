@@ -4,6 +4,7 @@ title: Feed
 permalink: /
 ---
 
+{%- capture feed -%}
 <div class="post-feed">
   {%- for post in site.posts -%}
   <article class="feed-post" data-index="{{ forloop.index0 }}">
@@ -15,6 +16,9 @@ permalink: /
   </article>
   {%- endfor -%}
 </div>
+{%- endcapture -%}
+{{ feed }}
+{% include post-scripts.html content=feed %}
 
 <script>
 (function () {
