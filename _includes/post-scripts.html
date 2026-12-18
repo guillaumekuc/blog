@@ -36,6 +36,7 @@ Used by the post layout and the feed page (which shows posts in full). {%- endco
       var doc = frame.contentDocument;
       if (!doc || !doc.body || doc.URL === 'about:blank') return;
       doc.documentElement.style.colorScheme = 'light';
+      doc.documentElement.dataset.mode = 'light'; // pages exported from Claude pick their theme with data-mode
       var resize = function () {
         var style = frame.contentWindow.getComputedStyle(doc.body);
         var height = doc.body.offsetHeight + parseFloat(style.marginTop) + parseFloat(style.marginBottom);
