@@ -92,6 +92,14 @@ section iframe {
   aspect-ratio: 16 / 9;
 }
 
+/* Standalone HTML pages shown in a post; post-scripts.html fits the height to the page */
+section iframe.html-embed {
+  aspect-ratio: auto;
+  height: 600px;
+  border: 0;
+  color-scheme: light;
+}
+
 footer {
   position: fixed;
   bottom: 0;

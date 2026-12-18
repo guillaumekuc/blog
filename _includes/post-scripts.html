@@ -1,4 +1,4 @@
-{%- comment -%} Renderers for post bodies (maths, GeoGebra, Music Notebook), each loaded only when the given HTML needs it.
+{%- comment -%} Renderers for post bodies (maths, GeoGebra, HTML pages, Music Notebook), each loaded only when the given HTML needs it.
 Used by the post layout and the feed page (which shows posts in full). {%- endcomment -%}
 {%- assign html = include.content -%}
 {% if html contains '\(' or html contains '\[' %}
@@ -24,6 +24,28 @@ Used by the post layout and the feed page (which shows posts in full). {%- endco
       showToolBar: false, showMenuBar: false, showAlgebraInput: false, showResetIcon: true,
       enableShiftDragZoom: true, scaleContainerClass: 'ggb-embed'
     }, true).inject(target.id);
+  });
+</script>
+{% endif %}
+
+{% if html contains 'class="html-embed"' %}
+<!-- HTML pages: each <iframe class="html-embed" src="page.html"> (same site) takes the height of its page, in light mode like the blog. -->
+<script>
+  document.querySelectorAll('iframe.html-embed').forEach(function (frame) {
+    function fit() {
+      var doc = frame.contentDocument;
+      if (!doc || !doc.body || doc.URL === 'about:blank') return;
+      doc.documentElement.style.colorScheme = 'light';
+      var resize = function () {
+        var style = frame.contentWindow.getComputedStyle(doc.body);
+        var height = doc.body.offsetHeight + parseFloat(style.marginTop) + parseFloat(style.marginBottom);
+        if (height) frame.style.height = Math.ceil(height) + 'px';
+      };
+      new frame.contentWindow.ResizeObserver(resize).observe(doc.body);
+      resize();
+    }
+    frame.addEventListener('load', fit);
+    if (frame.contentDocument && frame.contentDocument.readyState === 'complete') fit();
   });
 </script>
 {% endif %}
