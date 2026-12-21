@@ -88,6 +88,7 @@ permalink: /:title/
 remote_theme: pages-themes/minimal
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
   - jekyll-remote-theme
   - jekyll-inline-svg
 
