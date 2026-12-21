@@ -22,7 +22,8 @@ title: "guillaumekuc.blog"
 version: "2.1"
 year: 2026
 email: "guillaume@guillaumekuc.com"
-description: >- # this means to ignore newlines until "baseurl:"
+description: "Newsletter and articles on 2D & 3D digital arts, music, and tools, by Guillaume Kuc."
+image: /assets/img/guillaumekuc_feuxorion_M.jpg
 baseurl: "/blog" # the subpath of your site, e.g. /blog
 url: "https://guillaumekuc.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 profile: /assets/img/profilePic.jpg
@@ -88,6 +89,7 @@ permalink: /:title/
 remote_theme: pages-themes/minimal
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
   - jekyll-remote-theme
   - jekyll-inline-svg
 
