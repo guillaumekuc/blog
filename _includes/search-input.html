@@ -6,6 +6,7 @@ Example configuration (set these CSS variables externally):
   .search {
     --input-inactive-bg-color: #eee;
     --input-main-color: red;
+    --input-height: 34px; /* optional */
   }
 
 -->
@@ -34,22 +35,9 @@ Example configuration (set these CSS variables externally):
   align-items: center;
   justify-content: center;
   position: relative;
-  width: 150px;
-  height: 2em;
-  margin-left: auto;
-  margin-right: auto;
+  width: 100%;
+  height: var(--input-height, 34px);
   margin-bottom: 15px;
-  transition: all calc(1 * var(--12fps-frame-duration)) steps(2);
-}
-
-.search-input-container:hover {
-  transition: all calc(2 * var(--12fps-frame-duration)) steps(3);
-  transform: scale(1.05);
-}
-
-.search-input-container:focus-within {
-  transition: all calc(2 * var(--12fps-frame-duration)) steps(3);
-   width: 80%;
 }
 
 /* Search icon */
@@ -59,7 +47,7 @@ Example configuration (set these CSS variables externally):
   align-items: center;
   justify-content: center;
   position: absolute;
-  left: 10px;
+  left: 12px;
   top: 50%;
   transform: translateY(-50%);
   font-size: 16px;
@@ -82,7 +70,7 @@ Example configuration (set these CSS variables externally):
   align-items: center;
   justify-content: center;
   position: absolute;
-  right:10px;
+  right: 12px;
   top: 50%;
   transform: translateY(-50%);
   font-size: 16px;
@@ -107,11 +95,13 @@ Example configuration (set these CSS variables externally):
   height: 100%;
   border-radius:999px; /* large value auto caps to pill shape */
   border:none;
-  padding: 5px;
+  padding: 0 40px;
+  font-family: inherit;
+  font-size: 0.85em;
   background-color: var(--input-inactive-bg-color, #eee);
   outline-width: 0px;
   transition: all calc(1 * var(--12fps-frame-duration)) steps(2);
-    text-align: center;
+  text-align: left;
 }
 
 .search-input-container:focus-within #search-input {

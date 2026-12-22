@@ -86,7 +86,7 @@ Key fields in `_config.yml`:
   - Scroll-triggered visibility
   - Bounce animation on hover: squash and stretch
   - Smooth scroll back to top
-- **Search bar** — expandable, live filtering
+- **Search bar** — live filtering
 - **Reading time indicator**
 - **Color theme switch**
   - 5 hues of equal lightness value (Lab color mode): Teal, Coral, Olive, Lavender, Bronze
