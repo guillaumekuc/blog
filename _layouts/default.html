@@ -78,6 +78,11 @@
 
         {% endif site.socials %}
 
+        <!-- Newsletter signup -->
+        {% if site.newsletter %}
+          {% include newsletter-signup.html id="sidebar" %}
+        {% endif %}
+
         <!-- Search -->
         {% include search-input.html %}
 
