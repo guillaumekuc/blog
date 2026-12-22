@@ -73,6 +73,10 @@ socials:
     icon: "fa-solid fa-envelope"
     url: "mailto:guillaume@guillaumekuc.com"
     alt: "guillaume@guillaumekuc.com"
+  - title: "RSS feed"
+    icon: "fa-solid fa-rss"
+    url: "https://guillaumekuc.github.io/blog/feed.xml"
+    alt: "RSS feed"
 
 authors:
   guillaumekuc:
