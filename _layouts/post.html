@@ -8,6 +8,10 @@ layout: default
 
 <p><a class="copylink" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}" title="Copy Link"><i class="fa-solid fa-link"></i></a></p>
 
+{% if site.newsletter %}
+{% include newsletter-signup.html id="post" %}
+{% endif %}
+
 <script src="{{ '/assets/js/copy-link.js' | relative_url }}"></script>
 
 {% include post-scripts.html content=content %}
