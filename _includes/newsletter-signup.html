@@ -9,9 +9,8 @@ id: unique on the page (the form appears in the sidebar and under each post)
 Required: site.newsletter.username in _config.yml. Styles: .newsletter in assets/css/style.scss
 {%- endcomment -%}
 <form class="newsletter newsletter--{{ include.id }}" action="https://buttondown.com/api/emails/embed-subscribe/{{ site.newsletter.username }}" method="post" target="_blank">
-  <label class="newsletter-label" for="newsletter-email-{{ include.id }}">{{ site.newsletter.label }}</label>
   <div class="newsletter-row">
-    <input class="newsletter-input" type="email" name="email" id="newsletter-email-{{ include.id }}" placeholder="Your email" autocomplete="email" required>
+    <input class="newsletter-input" type="email" name="email" id="newsletter-email-{{ include.id }}" placeholder="Your email" aria-label="{{ site.newsletter.label }}" autocomplete="email" required>
     <button class="newsletter-btn" type="submit">Subscribe</button>
   </div>
 </form>

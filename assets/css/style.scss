@@ -271,7 +271,6 @@ header .search-results li:hover a {
 /* Newsletter signup (_includes/newsletter-signup.html) */
 .newsletter {
   --form-accent: var(--darker-primary-color);
-  --form-label: var(--text-color);
   box-sizing: border-box;
   max-width: 400px;
   margin: 0 auto 15px;
@@ -281,7 +280,6 @@ header .search-results li:hover a {
 
 header .newsletter {
   --form-accent: var(--light-primary-color);
-  --form-label: var(--sidebar-muted);
   width: 100%;
   max-width: none;
 }
@@ -289,13 +287,6 @@ header .newsletter {
 .newsletter--post {
   margin-top: 40px;
   margin-bottom: 40px;
-}
-
-.newsletter-label {
-  display: block;
-  margin-bottom: 8px;
-  font-size: 0.85em;
-  color: var(--form-label);
 }
 
 .newsletter-row {
