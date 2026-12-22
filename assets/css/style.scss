@@ -17,6 +17,8 @@
   --black-value: #000;
   --sidebar-width: 384px;  /* 1/5 of 1920px */
   --content-width: 768px; /* 2/5 of 1920px */
+  --sidebar-column: 270px; /* shared width of the sidebar blocks */
+  --field-height: 34px; /* newsletter and search fields */
   --sidebar-bg: #121212;
   --sidebar-muted: #aaa;
   --light-primary-color: #23def5; /* lightened+saturated primary for dark sidebar — overridden by JS */
@@ -159,6 +161,7 @@ header::-webkit-scrollbar-thumb {
 .header-inner {
   direction: ltr;
   display: grid;
+  grid-template-columns: minmax(0, var(--sidebar-column));
   justify-content: center;
   align-content: start;
   width: 100%;
@@ -182,6 +185,9 @@ header .title a small {
 }
 
 header .social-links {
+  display: flex;
+  justify-content: space-between;
+  --btn-spacer: 0;
   --btn-color: var(--sidebar-muted);
   --btn-hover-color: var(--light-primary-color);
 }
@@ -196,6 +202,7 @@ header .avatar {
 }
 
 header .search {
+  --input-height: var(--field-height);
   --input-main-color: var(--light-primary-color);
 }
 
@@ -275,7 +282,8 @@ header .search-results li:hover a {
 header .newsletter {
   --form-accent: var(--light-primary-color);
   --form-label: var(--sidebar-muted);
-  max-width: 270px;
+  width: 100%;
+  max-width: none;
 }
 
 .newsletter--post {
@@ -298,7 +306,7 @@ header .newsletter {
 .newsletter-input,
 .newsletter-btn {
   box-sizing: border-box;
-  height: 2.2em;
+  height: var(--field-height);
   border: none;
   border-radius: 999px;
   font-family: inherit;
@@ -441,6 +449,10 @@ header p {
     align-items: center;
   }
 
+  header .theme-selector {
+    justify-content: center;
+  }
+
   header {
     position: static;
     height: auto;
@@ -452,7 +464,6 @@ header p {
   .header-inner {
     padding: 20px;
     padding-bottom: 20px;
-    justify-items: center;
   }
   .wrapper {
     width: 100%;
