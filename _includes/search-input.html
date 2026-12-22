@@ -149,7 +149,7 @@ Example configuration (set these CSS variables externally):
   var sjs = SimpleJekyllSearch({
     searchInput: document.querySelector('#search-input'),
     resultsContainer: document.querySelector('#search-results'),
-    json: '/blog/search.json'
+    json: '{{ '/search.json' | relative_url }}'
   })
 
   function clearSearchField() {
