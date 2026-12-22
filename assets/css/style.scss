@@ -186,7 +186,8 @@ header .title a small {
 
 header .social-links {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 18px;
   --btn-spacer: 0;
   --btn-color: var(--sidebar-muted);
   --btn-hover-color: var(--light-primary-color);
